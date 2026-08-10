@@ -26,7 +26,7 @@ module.exports = {
       },
       {
         test: /\.css$/i,
-        use: [MiniCSSExtractPlugin.loader, 'style-loader', 'css-loader'],
+        use: [MiniCSSExtractPlugin.loader, 'css-loader'],
       },
       {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
@@ -42,6 +42,7 @@ module.exports = {
     new HtmlWebPackPlugin({
       template: './src/index.html',
       filename: './index.html',
-    })
+    }),
+    new MiniCSSExtractPlugin(),
   ],
 };
