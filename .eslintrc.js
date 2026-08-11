@@ -8,7 +8,7 @@ module.exports = {
   'overrides': [
     {
       'files': ['**/*/*.test.js'],
-      'plugins': ['jest'],
+      'plugins': ['jest', 'import'],
       'extends': ['plugin:jest/recommended'],
       'rules': { 'jest/prefer-expect-assertions': 'off' }
     }
@@ -17,5 +17,7 @@ module.exports = {
     'ecmaVersion': 'latest',
     'sourceType': 'module'
   },
-  'rules': {}
+  'rules': {
+    'import/extensions': ['error', 'ignorePackages']
+  }
 }
